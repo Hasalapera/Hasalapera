@@ -2,7 +2,7 @@
 <!-- THE CODE GRIMOIRE -->
 
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Hasala Shehan | The Code Grimoire"/>
+  <img src="./assets/banner.webp" width="100%" alt="Hasala Shehan | The Code Grimoire"/>
 </p>
 
 <p align="center">
@@ -17,9 +17,7 @@
 
 ## 📜 The Developer's Chronicle
 
-Greetings, traveller! I'm **Hasala Shehan**, a final-year ICT undergraduate at the University of Ruhuna.
-
-I enjoy transforming complex problems into simple, reliable and meaningful software solutions.
+I’m **Hasala Shehan**, a final-year ICT undergraduate at the University of Ruhuna, Sri Lanka. I build reliable systems, lead collaborative projects and enjoy solving problems from the database to the deployment pipeline.
 
 - 🎓 Bachelor of Information and Communication Technology (Hons)
 - 💻 Passionate about Full Stack Development and Software Engineering
@@ -27,8 +25,7 @@ I enjoy transforming complex problems into simple, reliable and meaningful softw
 - 🤝 Experienced in team leadership and real-world software projects
 - 🎯 Open to Software Engineering internship opportunities
 
-> "Any sufficiently advanced technology is indistinguishable from magic."  
-> — Arthur C. Clarke
+> **Logic × Creativity** — the only spell I need to turn ideas into working systems.
 
 ---
 
@@ -58,10 +55,10 @@ I enjoy transforming complex problems into simple, reliable and meaningful softw
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase,supabase&theme=dark" alt="Databases"/>
 </p>
 
-### The Art of Deployment
+### The Art of Deployment — tools I have used
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,docker,nginx,azure&theme=dark" alt="DevOps and cloud technologies"/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,nginx&theme=dark" alt="DevOps and cloud technologies"/>
 </p>
 
 ---
@@ -70,11 +67,11 @@ I enjoy transforming complex problems into simple, reliable and meaningful softw
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| **Mehera International** | Customer management system | React, Node.js, MySQL |
+| [**Mehera International**](https://github.com/Hasalapera/SMS-Mehera) | Sales and customer management system | React, Node.js, PostgreSQL |
 | **FOTLAB** | Laboratory chemical and inventory management system | React, Node.js, PostgreSQL |
-| **FOT-EVENTS** | University event management and approval system | Spring Boot, MySQL |
+| [**FOT-EVENTS**](https://github.com/Hasalapera/ems-fot) | University event management and approval system | Spring Boot, MySQL |
 | **Aviation Management** | Database-driven aviation operations system | React, Express, MySQL |
-| **Aviation Data Warehouse** | ETL pipeline and analytical data warehouse | MySQL, ETL, Metabase |
+| [**Aviation Data Warehouse**](https://github.com/Hasalapera/aviation-data-warehouse) | ETL pipeline and analytical data warehouse | MySQL, ETL, Metabase |
 
 ---
 
@@ -107,13 +104,46 @@ Currently expanding my knowledge in:
 
 ---
 
+## 🔮 The Arcane Compiler
+
+<p align="center">
+  <a href="https://hasalapera.github.io/Hasalapera/">
+    <img src="./assets/arcane-compiler.webp" width="100%" alt="The Arcane Compiler — a 30-second JavaScript quest"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Master the ancient spells of code.</b><br/>
+  A 30-second JavaScript challenge with 24 expressions. Build your streak, earn arcane points, and beat your personal best.<br/>
+  Play using mouse, touch, or keys <code>1</code>–<code>3</code>.
+</p>
+
+<p align="center">
+  <a href="https://hasalapera.github.io/Hasalapera/">
+    <img src="https://img.shields.io/badge/PLAY_THE_ARCANE_COMPILER-101915?style=for-the-badge&logo=javascript&logoColor=D4AF6E" alt="Play The Arcane Compiler"/>
+  </a>
+  <a href="./docs/index.html">
+    <img src="https://img.shields.io/badge/View_Source-101915?style=for-the-badge&logo=github&logoColor=D4AF6E" alt="View game source"/>
+  </a>
+</p>
+
+---
+
+## 🐍 The Enchanted Serpent
+
+<picture>
+  <img alt="Animated GitHub contribution serpent" src="https://raw.githubusercontent.com/Hasalapera/Hasalapera/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
+---
+
 ## 🦉 Send an Owl
 
 Let's connect, collaborate and build something meaningful.
 
 <p align="center">
-  <a href="https://github.com/Hasalapera">
-    <img src="https://img.shields.io/badge/GitHub-101915?style=for-the-badge&logo=github&logoColor=D4AF6E" alt="GitHub"/>
+  <a href="https://github.com/Hasalapera?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-101915?style=for-the-badge&logo=github&logoColor=D4AF6E" alt="Explore my repositories"/>
   </a>
 </p>
 
